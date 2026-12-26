@@ -1,0 +1,11 @@
+{
+    "version": 5,
+    "rules": [
+        {
+            "domain": [
+                "emby.sakiko.de",
+                "lite.cn2gias.uk"
+            ]
+        }
+    ]
+}
