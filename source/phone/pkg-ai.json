@@ -1,0 +1,19 @@
+{
+    "version": 5,
+    "rules": [
+        {
+            "package_name": [
+                "com.openai.chatgpt", 
+                "com.anthropic.claude", 
+                "com.google.android.apps.bard", 
+                "com.microsoft.copilot",
+                "com.facebook.aura", 
+                "ai.x.grok", 
+                "ai.x.grok.bot", 
+                "notion.id", 
+                "ai.nousresearch.hermes.mobile", 
+                "com.google.android.apps.antigravity" 
+            ]
+        }
+    ]
+}
